@@ -11,4 +11,5 @@ This repository is the finished web version. It needs a web server; double-click
 - Made with [Godot Engine](https://godotengine.org/license), MIT licence, © 2014-present Godot Engine contributors, © 2007-2014 Juan Linietsky, Ariel Manzur
 - Bodies, skin, clothes and hair: MakeHuman community (CC0)
 - Animations and animal base models: Mesh2Motion (CC0)
+- Comic portraits: made with an AI image generator (GPT Image, through ElevenLabs)
 - Fonts: Caprasimo and Figtree (SIL Open Font License)
