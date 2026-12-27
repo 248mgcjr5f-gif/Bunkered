@@ -27,7 +27,7 @@ p{margin:0 0 18px;text-shadow:0 1px 6px #000}
 <script src="godot.js?v=dfd3bf12"></script>
 <script>
 {
-const DELEN = [['game.wasm?v=dfd3bf12', 39514754], ['game.pck?v=dfd3bf12', 43655804]];   // [file, bytes]
+const DELEN = [['game.wasm?v=dfd3bf12', 39514754], ['game.pck?v=8b54ea82', 47161708]];   // [file, bytes]
 const totaal = DELEN.reduce((s, d) => s + d[1], 0), laden = document.getElementById('laden'), balk = document.querySelector('#balk i'), stap = document.getElementById('stap');
 const SLEUTEL = 'onderlicht-bunker-1', TAAL = 'bunkered-language';   // the first key keeps its old name, so saved games stay
 let taal = 'en'; try { if (localStorage.getItem(TAAL) === 'nl') taal = 'nl'; } catch (e) {}
