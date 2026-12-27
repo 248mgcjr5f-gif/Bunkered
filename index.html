@@ -29,10 +29,10 @@ h1::before{content:attr(data-t);position:absolute;inset:0;z-index:-1;color:#f6e8
 <body>
 <canvas id="canvas" tabindex="0">Your browser cannot show this game.</canvas>
 <div id="laden"><h1 data-t="Bunkered">Bunkered</h1><img id="trio" src="trio.webp" alt="" draggable="false"><div id="onder"><p id="slogan">Up there, the world is over. Down here, the light is on.</p><div id="balk"><i></i></div><p id="stap" role="status">Warming up the boiler</p></div></div>
-<script src="godot.js?v=ec3887b8"></script>
+<script src="godot.js?v=72528ecd"></script>
 <script>
 {
-const DELEN = [['game.wasm?v=ec3887b8', 39514754], ['game.pck?v=ec3887b8', 54989332]];   // [file, bytes]
+const DELEN = [['game.wasm?v=72528ecd', 39514754], ['game.pck?v=72528ecd', 54987796]];   // [file, bytes]
 const totaal = DELEN.reduce((s, d) => s + d[1], 0), laden = document.getElementById('laden'), balk = document.querySelector('#balk i'), stap = document.getElementById('stap');
 const SLEUTEL = 'onderlicht-bunker-1', TAAL = 'bunkered-language';   // the first key keeps its old name, so saved games stay
 let taal = 'en'; try { if (localStorage.getItem(TAAL) === 'nl') taal = 'nl'; } catch (e) {}
