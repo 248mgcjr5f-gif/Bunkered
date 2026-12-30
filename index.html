@@ -32,7 +32,7 @@ h1::before{content:attr(data-t);position:absolute;inset:0;z-index:-1;color:#f6e8
 <script src="godot.js?v=9bca2db9"></script>
 <script>
 {
-const DELEN = [['game.wasm?v=9bca2db9', 39514754], ['game.pck?v=fa07b5eb', 59816024]];   // [file, bytes]
+const DELEN = [['game.wasm?v=9bca2db9', 39514754], ['game.pck?v=848dfcd9', 60977672]];   // [file, bytes]
 const totaal = DELEN.reduce((s, d) => s + d[1], 0), laden = document.getElementById('laden'), balk = document.querySelector('#balk i'), stap = document.getElementById('stap');
 const SLEUTEL = 'onderlicht-bunker-1', TAAL = 'bunkered-language';   // the first key keeps its old name, so saved games stay
 let taal = 'en'; try { if (localStorage.getItem(TAAL) === 'nl') taal = 'nl'; } catch (e) {}
